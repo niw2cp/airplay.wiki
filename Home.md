@@ -19,5 +19,8 @@ They will also be available when you aren't connected to the internet
 There is regular weather updates for when you're on the road and need to know
 
 ##Traffic 
-There's also frequent local traffic updates  
+There's also frequent local traffic updates
+
+##Custom Messages 
+Add a text file to the OnAir folder and have anything you want typed in there and it'll be played to you personally 
 
