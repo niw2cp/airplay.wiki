@@ -4,8 +4,9 @@ Welcome to the airplay wiki!
 # Playlists
 You've got an OnAir folder and an OffAir folder
 
+
 ##OnAir
-With the OnAir folder have to have internet to listen
+With the OnAir folder you have to have internet to use
 You listen to what the broadcaster has picked and have regular ads/commercials
 Basically the opposite of OffAir
 
@@ -17,12 +18,15 @@ They will also be available when you aren't connected to the internet
 
 ##Weather
 There is regular local weather updates 
+They tell you what the temp is and rain storm updates
 
 ##Traffic 
 There's also regular local traffic updates
+This allows you to know what kind of traffic is on the main roads and if there is any major traffic issues
 
 ##Custom Messages 
-Add a text file to the OnAir folder and have anything you want typed in there and it'll be played to you personally 
+Add a text file to the OnAir folder and have anything you want read and its contents will be played over the air
+There's an option where you can pick between a young female, young male, adult female, or adult male
 
 ##PLaylog
 In this file you're able to look at your frequently played songs 
