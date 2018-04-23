@@ -8,7 +8,7 @@ You've got an OnAir folder and an OffAir folder
 ##OnAir
 With the OnAir folder you have to have internet to use
 You listen to what the broadcaster has picked and have regular ads/commercials
-Basically the opposite of OffAir
+You can suggest what songs you want to hear to the broadcaster 
 
 ##OffAir
 In the OffAir folder you have:
@@ -29,7 +29,7 @@ Add a text file to the OnAir folder and have anything you want read and its cont
 There's an option where you can pick between a young female, young male, adult female, or adult male
 
 ##PLaylog
-In this file you're able to look at your frequently played songs 
+In this file you're able to look at your frequently played songs by clicking on the recently played folder
 
 _WARNING:_
 NOT recommended. It could crash easily
