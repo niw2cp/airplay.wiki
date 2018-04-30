@@ -36,4 +36,4 @@ NOT recommended. It could crash easily
 
 ##Text Speech 
 In the Read file the developer has set announcements and time to update the listener
-It consist of any events or important things on the road
+It consist of time, date, temp, etc.
