@@ -34,4 +34,6 @@ In this file you're able to look at your frequently played songs by clicking on 
 _WARNING:_
 NOT recommended. It could crash easily
 
-##
+##Text Speech 
+In the Read file the developer has set announcements and time to update the listener
+It consist of any events or important things on the road
