@@ -5,12 +5,12 @@ Welcome to the airplay wiki!
 You've got an OnAir folder and an OffAir folder
 
 
-##OnAir
+## OnAir
 With the OnAir folder you have to have internet to use
 You listen to what the broadcaster has picked and have regular ads/commercials
 You can suggest what songs you want to hear to the broadcaster 
 
-##OffAir
+## OffAir
 In the OffAir folder you have:
 Any OffAir music/podcasts etc
 With the OffAir folder you're able to put what songs you prefer more and are able to see them
